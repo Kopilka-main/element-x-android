@@ -9,7 +9,9 @@
 package io.element.android.appconfig
 
 object AuthenticationConfig {
-    const val MATRIX_ORG_URL = "https://matrix.org"
+    // FitBond / ЛизаАлерт: сервер по умолчанию. Используется как дефолтный
+    // account provider; пользователю не нужно вводить адрес сервера вручную.
+    const val MATRIX_ORG_URL = "https://matrix.fitbond.ru"
 
     /**
      * URL with some docs that explain what's sliding sync and how to add it to your home server.
